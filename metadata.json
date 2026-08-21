@@ -1,0 +1,6 @@
+{
+  "name": "KarobarPilot",
+  "description": "Urdu, Roman Urdu, and English AI operating assistant for Pakistani WhatsApp and Instagram micro-businesses.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
